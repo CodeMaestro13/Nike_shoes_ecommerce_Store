@@ -46,7 +46,7 @@ const Footer = () => {
             {["Home", "Shop", "About Us", "Contact"].map((link, idx) => (
               <li
                 key={idx}
-                className="hover:text-white hover:translate-x-1 transition-all duration-300 cursor-pointer"
+                className="hover:text-white hover:translate-x-1 transition-all duration-300 cursor-crosshair"
               >
                 {link}
               </li>
@@ -69,7 +69,7 @@ const Footer = () => {
               (link, idx) => (
                 <li
                   key={idx}
-                  className="hover:text-white hover:translate-x-1 transition-all duration-300 cursor-pointer"
+                  className="hover:text-white hover:translate-x-1 transition-all duration-300 cursor-crosshair"
                 >
                   {link}
                 </li>
@@ -93,7 +93,7 @@ const Footer = () => {
               (Icon, idx) => (
                 <a
                   key={idx}
-                  className="hover:text-white hover:scale-110 transition-transform duration-300 cursor-pointer"
+                  className="hover:text-white hover:scale-110 transition-transform duration-300 cursor-crosshair"
                   href="#"
                 >
                   <Icon />

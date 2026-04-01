@@ -104,9 +104,9 @@ const Navbar = () => {
           {/* mobile hamburger menu */}
           {
             showMenu ? (
-              <HiMenuAlt1 onClick={toggleMenu} className='cursor-pointer transition-all md:hidden z-50' size={30} />
+              <HiMenuAlt1 onClick={toggleMenu} className='cursor-crosshair transition-all md:hidden z-50' size={30} />
             ) : (
-              <HiMenuAlt3 onClick={toggleMenu} className='cursor-pointer transition-all md:hidden z-50' size={30} />
+              <HiMenuAlt3 onClick={toggleMenu} className='cursor-crosshair transition-all md:hidden z-50' size={30} />
             )
           }
         </div>

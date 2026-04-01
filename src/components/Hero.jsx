@@ -174,7 +174,7 @@ const Hero = () => {
                       >
                       <div key={data.id}
                         onClick={() => handleActiveData(data)}
-                        className='cursor-pointer space-y-3 hover:scale-105 transition-all duration-200'>
+                        className='cursor-crosshair space-y-3 hover:scale-105 transition-all duration-200'>
                         <div className='flex justify-center'>
                           <img src={data.image} alt="" className={`w-[80px] img-shadow ${activeData.image === data.image ? "opacity-100 scale-110" : "opacity-50"}`} />
                         </div>

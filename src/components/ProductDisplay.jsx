@@ -23,10 +23,10 @@ const ProductDisplay = (props) => {
             <div className='flex md:1/2 flex-col mt-8 md:mt-0'>
                 <h1 className='text-foreground text-4xl font-bold'>{product.name}</h1>
                 <div className='flex items-center gap-1 text-gray-300 text-lg mt-4'>
-                    <Star fill='#138695' />
-                    <Star fill='#138695' />
-                    <Star fill='#138695' />
-                    <Star fill='#138695' />
+                    <Star fill='#FFFF00' />
+                    <Star fill='#FFFF00' />
+                    <Star fill='#FFFF00' />
+                    <Star fill='#FFFF00' />
                     <Star fill='gray' />
                     <p>(122)</p>
                 </div>
@@ -40,18 +40,18 @@ const ProductDisplay = (props) => {
                 <div>
                     <h1 className='font-semibold text-gray-300 text-2xl mt-4'>Select Size</h1>
                     <div className='flex flex-wrap gap-4 items-center my-4'>
-                        <div className='border border-gray-600 bg-gray-800/50 text-foreground p-4 hover:bg-gray-700/50 cursor-pointer'>UK 7</div>
-                        <div className='border border-gray-600 bg-gray-800/50 text-foreground p-4 hover:bg-gray-700/50 cursor-pointer'>UK 8</div>
-                        <div className='border border-gray-600 bg-gray-800/50 text-foreground p-4 hover:bg-gray-700/50 cursor-pointer'>UK 9</div>
-                        <div className='border border-gray-600 bg-gray-800/50 text-foreground p-4 hover:bg-gray-700/50 cursor-pointer'>UK 10</div>
-                        <div className='border border-gray-600 bg-gray-800/50 text-foreground p-4 hover:bg-gray-700/50 cursor-pointer'>UK 11</div>
+                        <div className='border border-gray-600 bg-gray-800/50 text-foreground p-4 hover:bg-gray-700/50 cursor-crosshair'>UK 7</div>
+                        <div className='border border-gray-600 bg-gray-800/50 text-foreground p-4 hover:bg-gray-700/50 cursor-crosshair'>UK 8</div>
+                        <div className='border border-gray-600 bg-gray-800/50 text-foreground p-4 hover:bg-gray-700/50 cursor-crosshair'>UK 9</div>
+                        <div className='border border-gray-600 bg-gray-800/50 text-foreground p-4 hover:bg-gray-700/50 cursor-crosshair'>UK 10</div>
+                        <div className='border border-gray-600 bg-gray-800/50 text-foreground p-4 hover:bg-gray-700/50 cursor-crosshair'>UK 11</div>
                     </div>
                 </div>
                 <Link to='/cart'>
                     <button onClick={() => { addToCart(product.id) }} className='bg-[#138695] text-white px-6 py-3 my-4 w-max'>ADD TO CART</button>
                 </Link>
                 <p className='text-gray-300'><span className='font-semibold'>Category :</span> Sports, Gym, Running</p>
-                <p className='text-gray-300'><span className='font-semibold'>Tags :</span> Modern, Latest</p>
+                <p className='text-gray-300'><span className='font-semibold'>Tags :</span> Modern, Latest</p> 
             </div>
         </div>
     )
